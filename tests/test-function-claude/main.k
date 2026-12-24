@@ -54,7 +54,6 @@ _items = [
                             name: "app"
                             ports: [{
                               containerPort: 8080
-                              protocol: "TCP"
                             }]
                           }]
                         }
@@ -86,7 +85,6 @@ _items = [
                     spec: {
                       ports: [{
                         port: 8080
-                        protocol: "TCP"
                         targetPort: 8080
                       }]
                       selector: {
