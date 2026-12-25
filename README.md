@@ -69,7 +69,9 @@ spec:
                delete it by omitting it from your output.
 
         5. Your output must only be a stream of YAML manifests, each separated by
-           "---". Submit the YAML stream to the submit_yaml_stream tool.
+           "---". Your final answer must be the raw YAML stream: do not wrap it, or
+           any manifest in it, in markdown code fences (```), and do not add any
+           text before or after it.
         </instructions>
 
         <example>
