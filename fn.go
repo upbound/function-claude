@@ -48,7 +48,7 @@ const (
 	credName = "claude"
 	credKey  = "ANTHROPIC_API_KEY"
 
-	defaultModel = "claude-sonnet-4-5-20250929"
+	defaultModel = "claude-sonnet-4-6"
 )
 
 // Variables used to form the prompt.

@@ -36,7 +36,7 @@ type Prompt struct {
 	SystemPrompt string `json:"systemPrompt"`
 	// UserPrompt to send to Claude.
 	UserPrompt string `json:"userPrompt"`
-	// ModelName is the optional Anthropic model name to use (e.g., "claude-sonnet-4-5-20250929").
+	// ModelName is the optional Anthropic model name to use (e.g., "claude-sonnet-4-6").
 	// If not specified, the default model will be used.
 	// See https://docs.claude.com/en/docs/about-claude/models/overview for available models.
 	// +optional
